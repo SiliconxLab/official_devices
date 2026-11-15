@@ -1,0 +1,7 @@
+AxionOS v2.9
+Build Date : 15/11/2026
+- Fixed audio muting after call disconnetion
+- Fixed low mic sensitivity
+- Fixed carrier video calling
+- Added Xiaomi Camera
+- Many more.
