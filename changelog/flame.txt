@@ -1,6 +1,5 @@
 Infinity v4.2
-Build Date : 09/11/2026
-- Workaround for a2dp
+Build Date : 26/11/2026
 - Switched to oss agm audio
 - Droped AudioFX app
 - Updated blobs from OS3.0.303.0.WGUINXM
