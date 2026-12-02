@@ -1,0 +1,4 @@
+Infinity v4.2
+Build Date : 02/12/2026
+ - Initial release
+ - Fixed many things
