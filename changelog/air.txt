@@ -1,7 +1,5 @@
 Infinity v4.2
-Build Date : 26/11/2026
- - Added Xiaomi Camera
- - Fixed Voice over wifi
- - Dialer: Revamp UI to Material Compose
- - Messaging: Revamp UI to Material Compose
- - Updater: Revamp UI & Fix live download progress updates
+Build Date : 02/12/2026
+ - Switched to oss kernel
+ - Fix some selinux denials
+ - Many more under the hood
